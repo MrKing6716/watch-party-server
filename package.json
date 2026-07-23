@@ -1,0 +1,13 @@
+{
+  "name": "watch-party-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лёгкий WebSocket-сервер-посредник для комнат совместного просмотра: только ретранслирует чат и команды play/pause/ссылку, само видео не хранит и не проксирует",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
